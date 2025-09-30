@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "481295899696",
+    "firebase_url": "https://bookappandroid-3209d-default-rtdb.firebaseio.com",
+    "project_id": "bookappandroid-3209d",
+    "storage_bucket": "bookappandroid-3209d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481295899696:android:224b6127b13303957f21f5",
+        "android_client_info": {
+          "package_name": "com.pro.book"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCItLJJg5XVCdGhN2IE8BkkyC7IASijTZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

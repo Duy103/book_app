@@ -1,0 +1,344 @@
+{
+  "address": {
+    "1722240834971": {
+      "address": "Chuong Duong, Hoan Kiem, Ha Noi",
+      "id": 1722240834971,
+      "name": "Nguyen Van Anh",
+      "phone": "0978787878",
+      "selected": false,
+      "userEmail": "test@gmail.com"
+    },
+    "1723837726119": {
+      "address": "cccvv",
+      "id": 1723837726119,
+      "name": "hh",
+      "phone": "000000",
+      "selected": false,
+      "userEmail": "hai2372k2@gmail.com"
+    },
+    "1723997357349": {
+      "address": "Thanh pho Thai Nguyen",
+      "id": 1723997357349,
+      "name": "Nguyen Van A",
+      "phone": "0986868686",
+      "selected": false,
+      "userEmail": "dangtin29932@gmail.com"
+    }
+  },
+  "admin": {
+    "1723863719653": {
+      "email": "tin@admin.com",
+      "id": 1723863719653
+    }
+  },
+  "category": [
+    null,
+    {
+      "id": 1,
+      "name": "Tiểu thuyết"
+    },
+    {
+      "id": 2,
+      "name": "Tình cảm"
+    },
+    {
+      "id": 3,
+      "name": "Khoa học"
+    }
+  ],
+  "feedback": {
+    "1722240771709": {
+      "comment": "App hoat dong rat tot !!!",
+      "email": "test@gmail.com",
+      "name": "Nguyen Van Anh",
+      "phone": "0987878787"
+    }
+  },
+  "order": {
+    "1731058546983": {
+      "address": {
+        "address": "Chuong Duong, Hoan Kiem, Ha Noi",
+        "id": 1722240834971,
+        "name": "Nguyen Van Anh",
+        "phone": "0978787878",
+        "selected": false,
+        "userEmail": "test@gmail.com"
+      },
+      "dateTime": "1731058546984",
+      "id": 1731058546983,
+      "listProductsName": "Rừng Na Uy, Chiến binh cầu vòng",
+      "paymentMethod": "Credit or debit card",
+      "price": 158,
+      "products": [
+        {
+          "count": 1,
+          "description": "Tiểu thuyết hư cấu",
+          "id": 1,
+          "image": "https://i.ibb.co/DrW4fDZ/book-1.jpg",
+          "name": "Rừng Na Uy",
+          "price": 23
+        },
+        {
+          "count": 3,
+          "description": "Tiểu thuyết tình cảm",
+          "id": 3,
+          "image": "https://i.ibb.co/ZLF7y9d/book-3.jpg",
+          "name": "Chiến binh cầu vòng",
+          "price": 45
+        }
+      ],
+      "rate": 5,
+      "review": "Giao hang rat nhanh !!!",
+      "status": 4,
+      "total": 143,
+      "userEmail": "test@gmail.com",
+      "voucher": 15
+    },
+    "1731058588207": {
+      "address": {
+        "address": "Chuong Duong, Hoan Kiem, Ha Noi",
+        "id": 1722240834971,
+        "name": "Nguyen Van Anh",
+        "phone": "0978787878",
+        "selected": false,
+        "userEmail": "test@gmail.com"
+      },
+      "dateTime": "1731058588208",
+      "id": 1731058588207,
+      "listProductsName": "Cuốn theo chiều gió, Lịch sử thời gian",
+      "paymentMethod": "ZaloPay",
+      "price": 272,
+      "products": [
+        {
+          "count": 2,
+          "description": "Hư cấu lịch sử",
+          "id": 4,
+          "image": "https://i.ibb.co/qg9N0Vf/book-4.jpg",
+          "name": "Cuốn theo chiều gió",
+          "price": 40
+        },
+        {
+          "count": 4,
+          "description": "Khoa học thường thức",
+          "id": 7,
+          "image": "https://i.ibb.co/SyqM40L/book-7.jpg",
+          "name": "Lịch sử thời gian",
+          "price": 48
+        }
+      ],
+      "rate": 0,
+      "status": 1,
+      "total": 245,
+      "userEmail": "test@gmail.com",
+      "voucher": 27
+    },
+    "1739860527874": {
+      "address": {
+        "address": "Chuong Duong, Hoan Kiem, Ha Noi",
+        "id": 1722240834971,
+        "isSelected": false,
+        "name": "Nguyen Van Anh",
+        "phone": "0978787878",
+        "userEmail": "test@gmail.com"
+      },
+      "dateTime": "1739860527875",
+      "id": 1739860527874,
+      "listProductsName": "Chiến binh cầu vòng",
+      "paymentMethod": "Credit or debit card",
+      "price": 225,
+      "products": [
+        {
+          "count": 5,
+          "description": "Tiểu thuyết tình cảm",
+          "id": 3,
+          "image": "https://i.ibb.co/ZLF7y9d/book-3.jpg",
+          "name": "Chiến binh cầu vòng",
+          "price": 45
+        }
+      ],
+      "rate": 0,
+      "status": 3,
+      "total": 192,
+      "userEmail": "test@gmail.com",
+      "voucher": 33
+    }
+  },
+  "product": [
+    null,
+    {
+      "banner": "https://i.ibb.co/ngTRW53/baner-1.jpg",
+      "category_id": 1,
+      "category_name": "Tiểu thuyết",
+      "description": "Tiểu thuyết hư cấu",
+      "featured": true,
+      "id": 1,
+      "image": "https://i.ibb.co/DrW4fDZ/book-1.jpg",
+      "info": "Rừng Na-Uy là tiểu thuyết của nhà văn Nhật Bản Murakami Haruki, được xuất bản lần đầu năm 1987. Với thủ pháp dòng ý thức, cốt truyện diễn tiến trong dòng hồi tưởng của nhân vật chính là chàng sinh viên bình thường Watanabe Tōru. Cậu ta đã trải qua nhiều cuộc tình chớp nhoáng với nhiều cô gái trẻ ưa tự do",
+      "name": "Rừng Na Uy",
+      "price": 25,
+      "rating": {
+        "289979111": {
+          "rate": 2.5,
+          "review": "Nice"
+        },
+        "289979574": {
+          "rate": 3,
+          "review": "Bad"
+        },
+        "1215540586": {
+          "rate": 4.5,
+          "review": "Well"
+        }
+      },
+      "sale": 10
+    },
+    {
+      "category_id": 1,
+      "category_name": "Cảm biến",
+      "description": "Tiểu thuyết bi kịch",
+      "id": 2,
+      "image": "https://i.ibb.co/njk59kq/book-2.jpg",
+      "info": "Những người khốn khổ là tiểu thuyết của văn hào Pháp Victor Hugo, được xuất bản năm 1862. Tác phẩm được đánh giá là một trong những tiểu thuyết nổi tiếng nhất của nền văn học thế giới thế kỷ 19",
+      "name": "Những người khốn khổ",
+      "price": 30,
+      "rating": {
+        "399893507": {
+          "rate": 5,
+          "review": "Rat ngon !!!"
+        }
+      },
+      "sale": 0
+    },
+    {
+      "category_id": 1,
+      "category_name": "Tiểu thuyết",
+      "description": "Tiểu thuyết tình cảm",
+      "id": 3,
+      "image": "https://i.ibb.co/ZLF7y9d/book-3.jpg",
+      "info": "Chiến binh cầu vồng là tác phẩm văn học thiếu nhi nổi tiếng của nhà văn Indonesia Andrea Hirata. Cuốn tiểu thuyết dựa trên những trải nghiệm thời thơ ấu của tác giả ở Belitung và được viết chỉ trong vỏn vẹn 6 tháng sau đó xuất bản lần đầu vào năm 2005.",
+      "name": "Chiến binh cầu vòng",
+      "price": 50,
+      "rating": {
+        "399893507": {
+          "rate": 5,
+          "review": "Tuyet voi !!!"
+        }
+      },
+      "sale": 10
+    },
+    {
+      "banner": "https://i.ibb.co/Br0ZWhg/baner-2.jpg",
+      "category_id": 2,
+      "category_name": "Tình cảm",
+      "description": "Hư cấu lịch sử",
+      "featured": true,
+      "id": 4,
+      "image": "https://i.ibb.co/qg9N0Vf/book-4.jpg",
+      "info": "Cuốn theo chiều gió, xuất bản lần đầu năm 1936, là một cuốn tiểu thuyết tình cảm của Margaret Mitchell, người đã giành giải Pulitzer với tác phẩm này năm 1937. Câu chuyện được đặt bối cảnh tại Georgia và Atlanta, miền Nam Hoa Kỳ trong suốt thời kì nội chiến và thời tái thiết",
+      "name": "Cuốn theo chiều gió",
+      "price": 40,
+      "rating": {
+        "399893507": {
+          "rate": 5,
+          "review": "San pham tuyet voi"
+        }
+      },
+      "sale": 0
+    },
+    {
+      "banner": "https://nshopvn.com/wp-content/uploads/2019/06/cach-lap-cam-bien-luc-FSR402.jpg",
+      "category_id": 2,
+      "category_name": "Tình cảm",
+      "description": "Tình cảm lãng mạn",
+      "id": 5,
+      "image": "https://i.ibb.co/qRd112F/book-5.jpg",
+      "info": "Mắt biếc là tiểu thuyết của nhà văn Nguyễn Nhật Ánh trong loạt truyện viết về tình yêu thanh thiếu niên của tác giả này cùng với Thằng quỷ nhỏ, Cô gái đến từ hôm qua",
+      "name": "Mắt biếc",
+      "price": 80,
+      "rating": {
+        "273202915": {
+          "rate": 5,
+          "review": "cafe ngon"
+        },
+        "289979574": {
+          "rate": 2.5,
+          "review": "Good"
+        },
+        "399893507": {
+          "rate": 5,
+          "review": "Rat tot"
+        }
+      },
+      "sale": 20
+    },
+    {
+      "banner": "https://i.ibb.co/r3yGdPY/baner-3.jpg",
+      "category_id": 3,
+      "category_name": "Khoa học",
+      "description": "Sinh vật học tiến hóa",
+      "featured": true,
+      "id": 6,
+      "image": "https://i.ibb.co/d7Z62gW/book-6.jpg",
+      "info": "Nguồn gốc các loài của Charles Darwin có thể được coi là một trong các ấn phẩm khoa học tiêu biểu và là tác phẩm nòng cốt của ngành sinh học tiến hóa. Tên đầy đủ của cuốn sách là Về nguồn gốc các loài thông qua chọn lọc tự nhiên, hay việc gìn giữ các chủng ưu thế thông qua cuộc đấu tranh sinh tồn",
+      "name": "Nguồn gốc các loài",
+      "price": 50,
+      "rating": {
+        "1215540586": {
+          "rate": 3,
+          "review": "Good"
+        }
+      },
+      "sale": 0
+    },
+    {
+      "category_id": 3,
+      "category_name": "Khoa học",
+      "description": "Khoa học thường thức",
+      "id": 7,
+      "image": "https://i.ibb.co/SyqM40L/book-7.jpg",
+      "info": "Lược sử thời gian là một cuốn sách khoa học phổ thông được viết bởi nhà vật lý lý thuyết người Anh Stephen Hawking và được xuất bản lần đầu tiên bởi Nhóm Xuất bản Bantam Dell vào năm 1988. Hawking viết cuốn sách này dành cho những độc giả chưa có kiến thức về vật lý",
+      "name": "Lịch sử thời gian",
+      "price": 60,
+      "rating": {
+        "1215540586": {
+          "rate": 5,
+          "review": ""
+        }
+      },
+      "sale": 20
+    }
+  ],
+  "voucher": {
+    "1": {
+      "discount": 10,
+      "id": 1,
+      "minimum": 0
+    },
+    "2": {
+      "discount": 15,
+      "id": 2,
+      "minimum": 200
+    },
+    "3": {
+      "discount": 30,
+      "id": 3,
+      "minimum": 500
+    },
+    "1717231605518": {
+      "discount": 40,
+      "id": 1717231605518,
+      "minimum": 800,
+      "minimumText": "Áp dụng cho đơn hàng tối thiểu 800.000vnd",
+      "selected": false,
+      "title": "Giảm giá 40%"
+    },
+    "1717231613917": {
+      "discount": 50,
+      "id": 1717231613917,
+      "minimum": 900,
+      "minimumText": "Áp dụng cho đơn hàng tối thiểu 900.000vnd",
+      "selected": false,
+      "title": "Giảm giá 50%"
+    }
+  }
+}
